@@ -1,0 +1,292 @@
+{
+  "hero": {
+    "label": "Enseignement",
+    "title": "Des cours structurés, alignés sur les référentiels, enrichis par une pratique réelle de l’entreprise.",
+    "subtitle": "Interventions en BTS, Bachelor et MBA : cours récurrents, modules spécialisés et formats intensifs, conçus pour transmettre des compétences directement mobilisables.\nAccompagnement possible en présentiel à Palaiseau, Orsay, Massy et Villebon-sur-Yvette, ainsi que dans l’ensemble du secteur de Saclay, ou à distance.",
+    "buttons": [
+      {
+        "label": "Discuter d'une intervention",
+        "type": "primary",
+        "link": "#contact"
+      }
+    ],
+    "slider": [
+      { "type": "image", "src": "./assets/slides/slide_kpi.webp" },
+      { "type": "image", "src": "./assets/slides/slide_cas_pratique.webp" },
+      { "type": "image", "src": "./assets/slides/slide_si.webp" },
+      { "type": "image", "src": "./assets/slides/slide_math.webp" }
+    ]
+  },
+
+  "aside": {
+    "title": "Au-delà des cours",
+    "text": "Méthode, rigueur et compréhension :\nce sont les mêmes leviers utilisés en cours comme en entreprise.\n\nCette approche permet d’accompagner efficacement :\n– des étudiants en formation\n– des élèves en difficulté\n– des préparations d’examen (BTS, DCG, bac)",
+    "cta": {
+      "label": "Voir les missions de conseil",
+      "link": "/"
+    }
+  },
+
+  "positioning": {
+    "title": "Une pédagogie structurée, adaptable aux exigences des établissements",
+    "text": "Les interventions sont construites pour s’intégrer aux référentiels et aux choix pédagogiques des établissements, tout en apportant une lecture opérationnelle des notions enseignées.",
+    "points": [
+      "Respect des référentiels et adaptation aux modalités pédagogiques définies",
+      "Mise en perspective à partir de situations professionnelles réelles et des sujets d’examen et situations d’évaluation",
+      "Traduction des concepts en compétences directement mobilisables"
+    ]
+  },
+
+  "pedagogy": {
+    "title": "Pédagogie",
+    "cards": [
+      {
+        "title": "Structuration",
+        "text": "Des cours construits de manière progressive et cohérente, adaptés aux niveaux des étudiants."
+      },
+      {
+        "title": "Mise en pratique",
+        "text": "Des cas concrets et exercices permettant une appropriation rapide des concepts."
+      },
+      {
+        "title": "Autonomie",
+        "text": "Un accompagnement visant à développer la capacité d’analyse et de décision des étudiants."
+      }
+    ]
+  },
+
+  "articulation": {
+    "title": "Articulation théorie / pratique",
+    "text": "Les concepts théoriques sont systématiquement reliés à des cas concrets pour en faciliter la compréhension et l’application.",
+    "points": [
+      "Lien constant avec des situations d’entreprise",
+      "Approche orientée résolution de problèmes",
+      "Adaptation aux contextes pédagogiques"
+    ]
+  },
+
+  "interventions": {
+    "title": "Modules d’enseignement dispensés",
+    "subtitle": "Interventions en BTS, DCG, Bachelor et MBA, en cours récurrents comme en modules spécialisés.",
+    "filtersLabel": "Filtrer par niveau :",
+    "filters": ["BTS", "DCG", "Bachelor", "MBA", "Autre"],
+    "items": [
+      {
+        "niveau": "BTS MCO",
+        "ecole": "Upstart (Massy)",
+        "annee": "1ère année",
+        "modules": ["Gestion opérationnelle"]
+      },
+      {
+        "niveau": "BTS MCO",
+        "ecole": "Upstart (Massy)",
+        "annee": "2ème année",
+        "modules": ["ADOC"]
+      },
+      {
+        "niveau": "BTS MCO",
+        "ecole": "Loanda",
+        "annee": "2ème année",
+        "modules": ["Développement de la relation client"]
+      },
+      {
+        "niveau": "DCG",
+        "ecole": "IHECF",
+        "annee": "1ère année",
+        "modules": ["Système d'information"]
+      },
+      {
+        "niveau": "Bachelor",
+        "ecole": "IHECF",
+        "annee": "",
+        "modules": ["Communication", "Pilotage de projet"]
+      },
+      {
+        "niveau": "MBA",
+        "ecole": "IHECF",
+        "annee": "",
+        "modules": ["Pilotage stratégique", "Visualisation des données"]
+      },
+      {
+        "niveau": "MBA",
+        "ecole": "CFA ITIS (Évry)",
+        "annee": "",
+        "modules": ["Indicateurs de performance commerciale"]
+      }
+    ]
+  },
+
+  "cours": {
+    "title": "Cours structurés",
+    "items": [
+      {
+        "id": "adoc",
+        "niveau": "BTS MCO",
+        "titre": "Analyse et Développement de la Relation Client",
+        "bloc_rncp": "Relation client",
+        "origine": ["Upstart", "Loanda"],
+        "objectifs": [
+          "Analyser la performance commerciale",
+          "Identifier les leviers d’action",
+          "Proposer des actions correctives"
+        ],
+        "formats": ["cours", "cas pratiques", "évaluation"]
+      },
+      {
+        "id": "gestion",
+        "niveau": "BTS MCO",
+        "titre": "Gestion opérationnelle",
+        "bloc_rncp": "Gestion",
+        "origine": ["Upstart"],
+        "objectifs": [
+          "Suivre les indicateurs",
+          "Analyser la rentabilité",
+          "Optimiser les performances"
+        ],
+        "formats": ["cours", "exercices"]
+      },
+      {
+        "id": "si",
+        "niveau": "DCG",
+        "titre": "Système d'information",
+        "bloc_rncp": "Systèmes d'information",
+        "origine": ["IHECF"],
+        "objectifs": [
+          "Comprendre les SI",
+          "Modéliser les données",
+          "Manipuler SQL"
+        ],
+        "formats": ["cours", "TP", "cas pratiques"]
+      }
+    ]
+  },
+
+  "modules": {
+    "title": "Modules spécifiques",
+    "items": [
+      {
+        "id": "ia",
+        "titre": "Intelligence artificielle",
+        "description": "Comprendre et déployer des usages concrets de l’IA en entreprise.",
+        "formats": ["atelier", "bootcamp"]
+      },
+      {
+        "id": "avant_vente",
+        "titre": "Avant-vente et appels d’offres",
+        "description": "Structurer une démarche commerciale efficace et sécurisée.",
+        "formats": ["atelier", "cas pratique"]
+      }
+    ]
+  },
+
+  "formats": {
+    "title": "Modalités d’intervention",
+    "subtitle": "Des formats complémentaires pour répondre à chaque objectif, chaque contexte et chaque contrainte.",
+
+    "icons": {
+      "impact": "icon-impact.svg",
+      "results": "icon-results.svg",
+      "cta": "icon-star.svg"
+    },
+
+    "items": [
+      {
+        "id": "cours_recurrents",
+        "icon": "icon-cours.svg",
+        "title": "Cours récurrents",
+        "tag": "INTERVENTION LONGUE DURÉE",
+
+        "impact": "Une prise en charge complète du module, avec une vision claire dès le départ, une continuité assurée sur toute la durée et un cadre d’intervention fiable et structuré pour les équipes pédagogiques et les apprenants.",
+
+        "problem": "Manque de visibilité sur l’année, progression hétérogène et évaluations peu structurées peuvent fragiliser l’efficacité d’un module.",
+
+        "process": [
+          "Analyse du programme et des exigences",
+          "Construction d’un planning annuel clair",
+          "Définition des évaluations en amont"
+        ],
+
+        "results": "Planning structuré, progression lisible, évaluations alignées et accès à une base documentaire complète."
+      },
+
+      {
+        "id": "bootcamp",
+        "icon": "icon-bootcamp.svg",
+        "title": "Bootcamps intensifs",
+        "tag": "INTERVENTION INTENSIVE",
+
+        "impact": "Une intervention intensive et ciblée pour aller à l’essentiel, lever les blocages et maximiser les chances de réussite à l’examen en un temps court.",
+
+        "problem": "À l’approche des examens, certaines notions peuvent sembler inaccessibles, rendant indispensable une intervention ciblée pour atteindre les objectifs attendus.",
+
+        "process": [
+          "Première séance pour situer les objectifs",
+          "Construction d’un plan d’action ciblé",
+          "Travail centré sur des sujets d’examen"
+        ],
+
+        "results": "Maîtrise des attendus de l’épreuve, capacité à traiter les sujets et préparation directe aux conditions d’examen."
+      },
+
+      {
+        "id": "ateliers",
+        "icon": "icon-ateliers.svg",
+        "title": "Ateliers opérationnels",
+        "tag": "INTERVENTION TERRAIN",
+
+        "impact": "Identifier rapidement les axes de valeur et transformer une situation existante en actions concrètes et immédiatement activables.",
+
+        "problem": "Les équipes disposent souvent des ressources et des outils, mais peinent à structurer leurs actions et à identifier rapidement les leviers à forte valeur.",
+
+        "process": [
+          "Observation des pratiques existantes",
+          "Identification des points de valeur",
+          "Mises en situation ciblées"
+        ],
+
+        "results": "Identification des axes de valeur, priorisation des actions et production d’un livrable, base d’action et de décision."
+      },
+
+      {
+        "id": "accompagnement",
+        "icon": "icon-accompagnement.svg",
+        "title": "Accompagnement individuel & groupes",
+        "tag": "INTERVENTION FLEXIBLE",
+
+        "impact": "Un accompagnement ciblé, structuré et adaptable, inscrit dans la durée et ajusté aux besoins, pour atteindre efficacement des objectifs académiques précis.",
+
+        "problem": "Certaines étapes du parcours académique nécessitent un accompagnement ciblé pour garantir une compréhension solide et des résultats à la hauteur des attentes.",
+
+        "process": [
+          "Accompagnement individuel ou en petits groupes",
+          "Structuration progressive du travail",
+          "Approche centrée sur les objectifs"
+        ],
+
+        "results": "Maîtrise des notions clés, capacité à traiter les exercices attendus et amélioration concrète des résultats."
+      }
+    ],
+
+    "cta": {
+      "title": "Des formats pensés pour l’impact",
+      "subtitle": "Chaque intervention est conçue pour générer des résultats concrets, mesurables et directement exploitables.",
+      "button": {
+        "label": "Discuter d’un format adapté",
+        "link": "#contact"
+      }
+    }
+  },
+
+  "cta": {
+    "title": "Une intervention adaptée à vos objectifs et à votre contexte",
+    "context": "Écoles, entreprises ou interventions spécifiques",
+    "subtitle": "Chaque intervention est construite à partir de vos objectifs, de votre niveau et de vos contraintes, pour garantir un impact concret.",
+    "buttons": [
+      {
+        "label": "Échanger sur votre besoin",
+        "type": "primary",
+        "link": "#contact"
+      }
+    ]
+  }
+}

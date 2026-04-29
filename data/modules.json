@@ -1,0 +1,250 @@
+{
+  "categories": ["Tous", "BTS", "DCG", "Bachelor", "MBA", "Spécifiques"],
+  "sections": {
+    "interventions": {
+      "label": "Interventions",
+      "titre": "Modules d’enseignement"
+    },
+    "cours": {
+      "label": "Cours",
+      "titre": "Cours structurés issus des interventions"
+    },
+    "modules": {
+      "label": "Modules spécifiques",
+      "titre": "Modules spécifiques"
+    }
+  },
+  "interventions": [
+    {
+      "categorie": "BTS",
+      "niveau": "Niveau 5",
+      "ecole": "Upstart (Massy)",
+      "annee": "BTS MCO - 1ère année",
+      "modules": ["Gestion opérationnelle"]
+    },
+    {
+      "categorie": "BTS",
+      "niveau": "Niveau 5",
+      "ecole": "Upstart (Massy)",
+      "annee": "BTS MCO - 1ère année",
+      "modules": ["Management de l’équipe commerciale"]
+    },
+    {
+      "categorie": "BTS",
+      "niveau": "Niveau 5",
+      "ecole": "Upstart (Massy)",
+      "annee": "BTS MCO - 1ère année",
+      "modules": ["Développement de la relation client et vente-conseil"]
+    },
+    {
+      "categorie": "BTS",
+      "niveau": "Niveau 5",
+      "ecole": "Upstart (Massy)",
+      "annee": "BTS MCO - 2ème année",
+      "modules": ["Développement de la relation client et vente-conseil"]
+    },
+    {
+      "categorie": "BTS",
+      "niveau": "Niveau 5",
+      "ecole": "Lohanda (Massy)",
+      "annee": "BTS MCO - 2ème année",
+      "modules": ["Animation et dynamisation de l’offre commerciale"]
+    },
+    {
+      "categorie": "DCG",
+      "niveau": "Niveau 5",
+      "ecole": "IHECF (Paris)",
+      "annee": "DCG - 1ère année",
+      "modules": ["Système d'information"]
+    },
+    {
+      "categorie": "Bachelor",
+      "niveau": "Niveau 6",
+      "ecole": "IHECF (Paris)",
+      "annee": "Bachelor Comptabilité",
+      "modules": [
+        "Communication",
+        "Pilotage de projet",
+        "Gestion portefeuille client"
+      ]
+    },
+    {
+      "categorie": "Bachelor",
+      "niveau": "Niveau 6",
+      "ecole": "IHECF (Paris)",
+      "annee": "Bachelor Contrôle de Gestion",
+      "modules": [
+        "Gestion des appels d'offre"
+      ]
+    },
+    {
+      "categorie": "MBA",
+      "niveau": "Niveau 7",
+      "ecole": "IHECF (Paris)",
+      "annee": "MBA 1 - MBA Système d'Information et Contrôle de Gestion",
+      "modules": [
+        "Management des systèmes d’information",
+        "Reporting & Data (Power BI)"
+      ]
+    },
+    {
+      "categorie": "MBA",
+      "niveau": "Niveau 7",
+      "ecole": "IHECF (Paris)",
+      "annee": "MBA 2 - Finance",
+      "modules": [
+        "Management et pilotage stratégique"
+      ]
+    },
+    {
+      "categorie": "MBA",
+      "niveau": "Niveau 7",
+      "ecole": "CFA ITIS (Évry)",
+      "annee": "MBA 2 - Manager commercial et marketing E-Business",
+      "modules": [
+        "Indicateurs de performance commerciale"
+      ]
+    },
+    {
+      "categorie": "Spécifiques",
+      "niveau": "Spécifiques",
+      "ecole": "",
+      "annee": "",
+      "modules": ["Préparation Bac (Maths)", "Soutien scolaire & remise à niveau"],
+      "badge": "Disponible à la demande"
+    }
+  ],
+
+  "cours": [
+    {
+      "id": "adoc",
+      "categorie": "BTS",
+      "niveau": "BTS MCO",
+      "titre": "Analyse et Développement de la Relation Client",
+      "alias": "ADOC",
+      "bloc_rncp": "Développement de la relation client",
+      "origine": ["Upstart (Massy)", "Loanda"],
+      "objectifs": [
+        "Analyser la performance commerciale",
+        "Identifier les leviers d’action",
+        "Proposer des actions correctives"
+      ],
+      "formats": ["cours", "cas pratique", "évaluation type BTS"]
+    },
+    {
+      "id": "gestion_op",
+      "categorie": "BTS",
+      "niveau": "BTS MCO",
+      "titre": "Gestion opérationnelle",
+      "bloc_rncp": "Gestion opérationnelle",
+      "origine": ["Upstart (Massy)"],
+      "objectifs": [
+        "Analyser les indicateurs de gestion",
+        "Suivre la rentabilité",
+        "Optimiser les performances opérationnelles"
+      ],
+      "formats": ["cours", "exercices", "cas pratiques"]
+    },
+    {
+      "id": "relation_client",
+      "categorie": "BTS",
+      "niveau": "BTS MCO",
+      "titre": "Développement de la relation client",
+      "bloc_rncp": "Relation client",
+      "origine": ["Loanda"],
+      "objectifs": [
+        "Développer la relation client",
+        "Fidéliser les clients",
+        "Améliorer l’expérience client"
+      ],
+      "formats": ["cours", "cas pratique", "mise en situation"]
+    },
+    {
+      "id": "si_dcg",
+      "categorie": "DCG",
+      "niveau": "DCG",
+      "titre": "Système d'information",
+      "bloc_rncp": "Système d'information de gestion",
+      "origine": ["IHECF"],
+      "objectifs": [
+        "Comprendre les systèmes d'information",
+        "Modéliser les données (MCD)",
+        "Manipuler les bases de données (SQL)"
+      ],
+      "formats": ["cours", "travaux pratiques", "études de cas"]
+    },
+    {
+      "id": "kpi_mba",
+      "categorie": "MBA",
+      "niveau": "MBA",
+      "titre": "Indicateurs de performance commerciale",
+      "bloc_rncp": "Pilotage de la performance",
+      "origine": ["CFA ITIS (Évry)"],
+      "objectifs": [
+        "Construire des KPI pertinents",
+        "Analyser la performance commerciale",
+        "Piloter l’activité via les indicateurs"
+      ],
+      "formats": ["cours", "cas pratiques", "reporting"]
+    },
+    {
+      "id": "pilotage_strategique",
+      "categorie": "MBA",
+      "niveau": "MBA",
+      "titre": "Pilotage stratégique",
+      "bloc_rncp": "Stratégie et pilotage",
+      "origine": ["IHECF"],
+      "objectifs": [
+        "Analyser les orientations stratégiques",
+        "Construire des plans d’action",
+        "Piloter la performance globale"
+      ],
+      "formats": ["cours", "cas pratiques"]
+    },
+    {
+      "id": "data_visualisation",
+      "categorie": "MBA",
+      "niveau": "MBA",
+      "titre": "Visualisation et outils de données",
+      "bloc_rncp": "Analyse de données",
+      "origine": ["IHECF"],
+      "objectifs": [
+        "Structurer les données",
+        "Créer des visualisations pertinentes",
+        "Interpréter les résultats"
+      ],
+      "formats": ["cours", "travaux pratiques"]
+    }
+  ],
+
+  "modules": [
+    {
+      "id": "ia",
+      "titre": "Module Intelligence Artificielle",
+      "type": "module spécialisé",
+      "items": [
+        "Intervention en entreprise ou en école",
+        "Identification et structuration de cas d’usage à forte valeur",
+        "Mise en œuvre pragmatique à partir d’outils existants",
+        "Approche progressive, du cadrage à l’appropriation des usages"
+      ],
+      "positionnement": "Conçu pour s’intégrer aussi bien dans un cursus de formation que dans un contexte opérationnel, le module vise une appropriation concrète et progressive des usages.",
+      "description": "Comprendre et mettre en œuvre des usages concrets de l’intelligence artificielle, à travers des formats courts adaptés aux écoles et aux entreprises.",
+      "formats": ["Atelier", "Bootcamp", "Accompagnement"]
+    },
+    {
+      "id": "avant_vente",
+      "titre": "Module Avant-vente et réponse à appel d’offres",
+      "type": "module spécialisé",
+      "items": [
+        "Analyse du cahier des charges et stratégie de réponse",
+        "Structuration des dossiers (technique, fonctionnel, financier, juridique)",
+        "Coordination des contributions et pilotage de la réponse",
+        "Préparation des soutenances et mises en situation"
+      ],
+      "positionnement": "Conçu pour s’intégrer aussi bien dans un cursus de formation que dans un contexte opérationnel, le module permet de structurer une réponse complète à appel d’offres et de renforcer les capacités des équipes sur des situations réelles.",
+      "description": "Structurer et sécuriser la réponse à appel d’offres, de l’analyse du besoin jusqu’à la soutenance, à travers des formats adaptés aux écoles et aux entreprises.",
+      "formats": ["Atelier", "Bootcamp", "Accompagnement"]
+    }
+  ]
+}

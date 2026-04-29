@@ -1,0 +1,16 @@
+node_modules/
+dist/
+
+# Images
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.svg
+*.avif
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
