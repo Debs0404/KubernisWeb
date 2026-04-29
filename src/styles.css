@@ -602,6 +602,33 @@ body:not(.teaching-page) .hero-subtitle {
   object-fit: cover;
 }
 
+.preparation-placeholder-frame {
+  background:
+    radial-gradient(circle at 72% 22%, rgba(123, 213, 245, 0.12), transparent 22%),
+    linear-gradient(180deg, rgba(17, 24, 42, 0.06), rgba(17, 24, 42, 0.18)),
+    #ddd7df;
+}
+
+.preparation-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(31, 41, 55, 0.48);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.44), rgba(255, 255, 255, 0.1)),
+    repeating-linear-gradient(
+      135deg,
+      rgba(95, 74, 131, 0.06) 0 18px,
+      rgba(95, 74, 131, 0.02) 18px 36px
+    );
+}
+
 .frame-overlay {
   position: absolute;
   inset: auto 1.1rem 1.1rem 1.1rem;
@@ -1092,6 +1119,13 @@ body:not(.teaching-page) .intro-band .signal-list li::before {
   background: linear-gradient(180deg, #f5f1f7 0%, #f7f3f8 100%);
 }
 
+.preparation-bridge-section {
+  background:
+    radial-gradient(circle at 84% 20%, rgba(139, 92, 246, 0.12), transparent 24%),
+    linear-gradient(180deg, #f5f3f8 0%, #f8f7fb 100%);
+  padding-top: 4.2rem;
+}
+
 .teaching-visual-card {
   padding: 0.75rem;
   border-radius: var(--radius);
@@ -1255,8 +1289,10 @@ body:not(.teaching-page) .bridge-card {
 }
 
 .teaching-page #formats .section-subtitle.formats-subtitle {
-  max-width: none;
+  max-width: 72rem;
+  margin: -1rem 0 1.35rem;
   color: rgba(248, 245, 251, 0.82);
+  line-height: 1.65;
   white-space: nowrap;
 }
 
@@ -2255,6 +2291,17 @@ body:not(.teaching-page) .bridge-card {
   margin-top: 0.55rem;
 }
 
+.teaching-page .signal-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.teaching-page .signal-link:hover {
+  text-decoration: underline;
+  text-decoration-color: rgba(139, 124, 255, 0.65);
+  text-underline-offset: 0.18em;
+}
+
 .section-dark .dark-list,
 .founder-section .dark-list,
 .bridge-card .dark-list {
@@ -2719,6 +2766,168 @@ body:not(.teaching-page) .bridge-card {
   color: rgba(224, 213, 255, 0.92);
 }
 
+.course-page .geo-section {
+  position: relative;
+  background:
+    radial-gradient(circle at 88% 22%, rgba(139, 92, 246, 0.08), transparent 22%),
+    linear-gradient(180deg, #fcfbfd 0%, #f4f2f8 100%);
+}
+
+.course-page .geo-section .container {
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) minmax(220px, 0.82fr);
+  gap: clamp(1.5rem, 4vw, 3.25rem);
+  align-items: start;
+}
+
+.course-page .geo-section .container::after {
+  content: "";
+  min-height: 100%;
+  border-radius: 24px;
+  border: 1px solid rgba(139, 92, 246, 0.12);
+  background:
+    radial-gradient(circle at 28% 22%, rgba(139, 92, 246, 0.14), transparent 20%),
+    linear-gradient(145deg, rgba(255, 255, 255, 0.72), rgba(244, 239, 250, 0.56));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.72);
+}
+
+.course-page .geo-section .section-heading {
+  max-width: 760px;
+}
+
+.course-page .geo-section .section-heading h2 {
+  max-width: 720px;
+}
+
+.course-page .geo-section .section-heading > p {
+  max-width: 72ch;
+}
+
+.course-page .geo-section + .final-cta {
+  background:
+    linear-gradient(180deg, rgba(241, 236, 248, 0.95) 0%, rgba(241, 236, 248, 0.18) 28%, transparent 48%);
+}
+
+.course-page .geo-section-wide {
+  background:
+    radial-gradient(circle at 86% 18%, rgba(139, 92, 246, 0.06), transparent 26%),
+    linear-gradient(115deg, #fcfbfd 0%, #f7f5fa 56%, #f2eef7 100%);
+  padding-top: 4.3rem;
+  padding-bottom: 5rem;
+}
+
+.course-page .geo-section-wide .container {
+  display: block;
+}
+
+.course-page .geo-section-wide .container::after {
+  display: none;
+}
+
+.course-page .geo-section-wide .section-heading {
+  width: min(78%, 980px);
+  max-width: 980px;
+}
+
+.course-page .geo-section-wide .section-heading.narrow {
+  width: min(78%, 980px);
+  max-width: 980px;
+}
+
+.course-page .geo-section-wide .section-heading h2 {
+  max-width: 860px;
+  margin-bottom: 1.5rem;
+}
+
+.course-page .geo-section-wide .section-heading > p {
+  max-width: 980px;
+  line-height: 1.72;
+  margin-bottom: 1rem;
+}
+
+.course-page .geo-section-wide + .final-cta {
+  padding-top: 3.5rem;
+  background:
+    radial-gradient(circle at 52% 0%, rgba(139, 92, 246, 0.07), transparent 36%),
+    linear-gradient(180deg, rgba(243, 239, 248, 0.88) 0%, rgba(243, 239, 248, 0.14) 34%, transparent 60%);
+}
+
+.course-page .format-system-section {
+  background:
+    radial-gradient(circle at 18% 12%, rgba(255, 255, 255, 0.22), transparent 18%),
+    radial-gradient(circle at 86% 22%, rgba(108, 92, 231, 0.12), transparent 26%),
+    linear-gradient(145deg, #e9edf5 0%, #dde4ef 52%, #d7deea 100%);
+  padding-top: 5.6rem;
+  padding-bottom: 4rem;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.58),
+    inset 0 48px 84px rgba(81, 63, 118, 0.06);
+}
+
+.course-page .associated-pages-section {
+  background:
+    radial-gradient(circle at 82% 18%, rgba(255, 255, 255, 0.36), transparent 24%),
+    linear-gradient(180deg, #faf9fc 0%, #f5f3f8 100%);
+}
+
+.course-page .format-system-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.42fr) minmax(0, 0.86fr);
+  gap: clamp(2rem, 4.8vw, 4rem);
+  align-items: center;
+}
+
+.course-page .format-system-copy {
+  max-width: 860px;
+}
+
+.course-page .format-system-heading {
+  max-width: 640px;
+  margin-bottom: 1rem;
+}
+
+.course-page .format-system-heading h2 {
+  max-width: 640px;
+}
+
+.course-page .format-system-copy p {
+  max-width: 72ch;
+  margin-bottom: 1.05rem;
+}
+
+.course-page .format-system-note {
+  margin-top: 1.35rem;
+  color: #4f5565;
+}
+
+.course-page .format-system-matrix {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.course-page .format-mode-card {
+  min-height: 190px;
+  padding: 1.45rem;
+  border: 1px solid rgba(139, 92, 246, 0.16);
+  border-radius: 16px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.94), rgba(248, 245, 252, 0.9));
+  box-shadow:
+    0 16px 36px rgba(17, 24, 42, 0.08),
+    0 6px 16px rgba(95, 74, 131, 0.08);
+}
+
+.course-page .format-mode-card h3 {
+  margin-bottom: 0.7rem;
+}
+
+.course-page .format-mode-card p {
+  margin: 0;
+  color: #646b7c;
+  line-height: 1.65;
+}
+
 .course-page .final-cta-card .eyebrow {
   color: rgba(248, 245, 251, 0.84);
 }
@@ -2757,6 +2966,12 @@ body:not(.teaching-page) .bridge-card {
   align-items: center;
 }
 
+.footer-nav-stack {
+  display: grid;
+  gap: 0.6rem;
+  justify-items: end;
+}
+
 .footer .brand {
   color: var(--violet-strong);
 }
@@ -2769,6 +2984,22 @@ body:not(.teaching-page) .bridge-card {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
+}
+
+.footer-links-academic {
+  gap: 0.75rem;
+  justify-content: flex-end;
+}
+
+.footer-links-title {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--violet-strong);
+  text-align: right;
 }
 
 .footer-links a {
@@ -2867,6 +3098,38 @@ body:not(.teaching-page) .bridge-card {
   .formats-grid,
   .modules-grid {
     grid-template-columns: 1fr;
+  }
+
+  .footer-nav-stack {
+    justify-items: start;
+  }
+
+  .footer-links-academic {
+    justify-content: flex-start;
+  }
+
+  .footer-links-title {
+    text-align: left;
+  }
+
+  .course-page .geo-section .container {
+    grid-template-columns: 1fr;
+  }
+
+  .course-page .geo-section .container::after {
+    display: none;
+  }
+
+  .course-page .format-system-grid,
+  .course-page .format-system-matrix {
+    grid-template-columns: 1fr;
+  }
+
+  .course-page .format-system-copy,
+  .course-page .format-system-copy p,
+  .course-page .format-system-heading,
+  .course-page .format-system-heading h2 {
+    max-width: none;
   }
 
   .hero-copy h1 {

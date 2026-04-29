@@ -291,7 +291,17 @@ function Interventions({ interventions = {}, onOpen }) {
                     <ul className="signal-list dark-list">
                       {intervention.modules.map((module) => (
                         <li key={`${intervention.ecole || intervention.niveau || ''}-${intervention.annee || ''}-${module}`}>
-                          {module}
+                          {intervention.niveau === 'Spécifiques' ? (
+                            <a
+                              className="signal-link"
+                              href="/cours-particuliers-maths-palaiseau/"
+                              onClick={(event) => event.stopPropagation()}
+                            >
+                              {module}
+                            </a>
+                          ) : (
+                            module
+                          )}
                         </li>
                       ))}
                     </ul>

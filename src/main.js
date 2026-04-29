@@ -20,6 +20,30 @@ document.querySelectorAll('[data-cours-link]').forEach((link) => {
   link.setAttribute('href', isLocalHost ? '/cours-maths/' : 'https://formation.kubernis.com/cours-maths/');
 });
 
+const academicLinks = {
+  individual: {
+    local: '/cours-particuliers-maths-palaiseau/#individuel',
+    production: 'https://formation.kubernis.com/cours-particuliers-maths-palaiseau/#individuel'
+  },
+  intensive: {
+    local: '/cours-maths-preparation-bac-palaiseau/#commando',
+    production: 'https://formation.kubernis.com/cours-maths-preparation-bac-palaiseau/#commando'
+  },
+  group: {
+    local: '/cours-maths-groupe-palaiseau/#collectif',
+    production: 'https://formation.kubernis.com/cours-maths-groupe-palaiseau/#collectif'
+  }
+};
+
+document.querySelectorAll('[data-academic-link]').forEach((link) => {
+  const key = link.getAttribute('data-academic-link');
+  const config = academicLinks[key];
+
+  if (!config) return;
+
+  link.setAttribute('href', isLocalHost ? config.local : config.production);
+});
+
 const auditTrigger = document.querySelector('#cta-audit');
 const consultingContactForm = document.querySelector('#contact-form');
 const pageForms = document.querySelectorAll('form');

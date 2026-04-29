@@ -110,8 +110,11 @@
       "niveau": "Spécifiques",
       "ecole": "",
       "annee": "",
-      "modules": ["Préparation Bac (Maths)", "Soutien scolaire & remise à niveau"],
-      "badge": "Disponible à la demande"
+      "modules": [
+        "Préparation Bac (Maths)",
+        "Soutien scolaire & remise à niveau",
+        "Cours collectifs & méthodologie"
+      ]
     }
   ],
 
