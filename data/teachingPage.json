@@ -1,8 +1,8 @@
 {
   "hero": {
     "label": "Enseignement",
-    "title": "Des cours structurés, alignés sur les référentiels, enrichis par une pratique réelle de l’entreprise.",
-    "subtitle": "Interventions en BTS, Bachelor et MBA : cours récurrents, modules spécialisés et formats intensifs, conçus pour transmettre des compétences directement mobilisables.\nAccompagnement possible en présentiel à Palaiseau, Orsay, Massy et Villebon-sur-Yvette, ainsi que dans l’ensemble du secteur de Saclay, ou à distance.",
+    "title": "Interventions en gestion, management, commerce et systèmes d’information",
+    "subtitle": "Interventions en BTS, DCG, Bachelor et MBA, ainsi qu’en formation interne pour les entreprises, avec une approche concrète, structurée et directement mobilisable.\nPrésentiel possible à Palaiseau, Orsay, Massy et Villebon-sur-Yvette, ainsi que dans l’ensemble du secteur de Saclay, ou à distance selon les besoins.",
     "buttons": [
       {
         "label": "Discuter d'une intervention",
@@ -11,10 +11,10 @@
       }
     ],
     "slider": [
-      { "type": "image", "src": "./assets/slides/slide_kpi.webp" },
-      { "type": "image", "src": "./assets/slides/slide_cas_pratique.webp" },
-      { "type": "image", "src": "./assets/slides/slide_si.webp" },
-      { "type": "image", "src": "./assets/slides/slide_math.webp" }
+      { "type": "image", "src": "./assets/slides/slide_kpi.webp", "alt": "Indicateurs de performance commerciale et pilotage de l’activité" },
+      { "type": "image", "src": "./assets/slides/slide_cas_pratique.webp", "alt": "Cas pratique de management et d’organisation d’entreprise" },
+      { "type": "image", "src": "./assets/slides/slide_si.webp", "alt": "Systèmes d’information, données et structuration des processus" },
+      { "type": "image", "src": "./assets/slides/slide_math.webp", "alt": "Cours structurés et préparation académique en mathématiques" }
     ]
   },
 

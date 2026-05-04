@@ -47,7 +47,7 @@ export default function HeroSlider({ slides = [] }) {
               playsInline
             />
           ) : slide.src ? (
-            <img src={resolveMediaPath(slide.src)} alt={slide.alt || ''} />
+            <img src={resolveMediaPath(slide.src)} alt={slide.alt || ''} loading="lazy" />
           ) : (
             <div className="hero-slide-placeholder" role="img" aria-label={slide.alt}>
               <span>{slide.label}</span>

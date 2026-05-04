@@ -1,0 +1,37 @@
+[
+  {
+    "impact": "-70 %",
+    "impactLabel": "Temps de consolidation",
+    "title": "Reporting & consolidation",
+    "before": "Copier-coller Excel, consolidation manuelle et risques d'erreurs sur les chiffres.",
+    "after": "Centralisation automatique des données et reporting plus fiable."
+  },
+  {
+    "impact": "-50 %",
+    "impactLabel": "Temps de traitement éditorial",
+    "title": "Publication & validation de contenus",
+    "before": "Multiples validations manuelles, contenus dispersés et retards de publication.",
+    "after": "Workflow éditorial plus fluide et publication synchronisée."
+  },
+  {
+    "impact": "-70 %",
+    "impactLabel": "Recherche documentaire",
+    "title": "Structuration documentaire",
+    "before": "Informations introuvables, doublons et perte de contexte dans les espaces documentaires.",
+    "after": "Organisation claire et accès plus rapide aux ressources utiles."
+  },
+  {
+    "impact": "-40 %",
+    "impactLabel": "Charge administrative répétitive",
+    "title": "Traitement de demandes récurrentes",
+    "before": "Tri manuel des demandes, réponses répétitives et perte de temps administrative.",
+    "after": "Qualification simplifiée et traitement plus fluide des demandes."
+  },
+  {
+    "impact": "Quelques minutes au lieu de plusieurs heures",
+    "impactLabel": "Préparation de décision",
+    "title": "Synthèse & arbitrage",
+    "before": "Informations dispersées et arbitrages ralentis par le temps de synthèse.",
+    "after": "Vision consolidée et décisions préparées beaucoup plus rapidement."
+  }
+]

@@ -167,6 +167,14 @@ function Positioning({ positioning = {} }) {
           ))}
         </ul>
       )}
+      <div className="teaching-inline-note">
+        <p>
+          Ces enseignements sont directement issus de <a href="/" data-conseil-link>missions d’accompagnement en entreprise</a>.
+        </p>
+        <p>
+          Des ateliers et formations peuvent être organisés en entreprise pour accompagner les équipes dans l’utilisation de l’intelligence artificielle et des outils d’automatisation, avec une approche concrète et directement applicable.
+        </p>
+      </div>
     </>
   );
 }

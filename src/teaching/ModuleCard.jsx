@@ -30,10 +30,16 @@ export default function ModuleCard({ module, onOpen }) {
     Bootcamp: '#bootcamp',
     Accompagnement: '#accompagnement'
   };
+  const anchorId = module.id === 'ia'
+    ? 'module-ia'
+    : module.id === 'avant_vente'
+      ? 'module-avantvente'
+      : undefined;
 
   return (
     <article
       className="module-card specific-module-card"
+      id={anchorId}
       role="button"
       tabIndex={0}
       onClick={() => onOpen?.(module)}

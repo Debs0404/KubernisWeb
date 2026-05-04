@@ -1,0 +1,98 @@
+{
+  "individual": {
+    "label": "3 OFFRES COMPLÉMENTAIRES",
+    "title": "Un cadre clair pour retrouver méthode, régularité et autonomie",
+    "description": "Chaque séance de cours particuliers en mathématiques, en présentiel sur le plateau de Saclay ou à distance, s’appuie sur les besoins réels de l’élève pour installer des repères stables, reprendre confiance et faire progresser le travail dans la durée. L’objectif est de structurer les apprentissages et de rendre les notions réellement maîtrisables.",
+    "conclusion": "Vous ne venez pas simplement suivre un cours de mathématiques.",
+    "conclusionHighlight": "L’objectif est de construire un cadre de travail solide pour progresser avec méthode et retrouver de la régularité.",
+    "image": "/images/course-framework-individual-v4.webp",
+    "imageAlt": "Élève travaillant ses mathématiques avec un support structuré dans un cadre individuel",
+    "cta": null,
+    "items": [
+      {
+        "title": "Un travail ciblé sur les vrais points de friction",
+        "description": "Chaque séance de cours particuliers en mathématiques se concentre sur les difficultés concrètes de l’élève pour éviter la dispersion et reconstruire des bases solides et directement exploitables.",
+        "icon": "/images/cp-1-suivi-v2.webp"
+      },
+      {
+        "title": "Des méthodes immédiatement réutilisables",
+        "description": "Les méthodes de résolution sont clarifiées pas à pas pour être réutilisées sur les exercices de mathématiques, que ce soit en devoir, en contrôle ou en préparation d’examen.",
+        "icon": "/images/cp-2-methodologie-v2.webp"
+      },
+      {
+        "title": "Un rythme adapté au niveau réel",
+        "description": "Le rythme de travail s’ajuste selon le niveau observé, que ce soit en cours particuliers à domicile à Palaiseau, Orsay, Massy ou en distanciel, pour garantir une progression cohérente.",
+        "icon": "/images/cp-3-blocage-v2.webp"
+      },
+      {
+        "title": "Plus de confiance, puis plus d’autonomie",
+        "description": "L’objectif est de permettre à l’élève de progresser durablement en mathématiques, avec plus de repères, moins d’hésitation et une capacité à travailler seul de manière efficace.",
+        "icon": "/images/cp-4-autonomie-v2.webp"
+      }
+    ]
+  },
+  "intensive": {
+    "label": "3 OFFRES COMPLÉMENTAIRES",
+    "title": "Une préparation ciblée pour sécuriser vite les bases utiles",
+    "description": "Quand l’échéance approche, le travail va à l’essentiel : repères indispensables, exercices rentables et rythme resserré pour gagner en efficacité.",
+    "conclusion": "Vous ne venez pas simplement réviser davantage.",
+    "conclusionHighlight": "Vous travaillez dans un cadre conçu pour retrouver vite des repères utiles et aborder l’échéance avec plus d’efficacité.",
+    "image": "/images/course-framework-intensive-v3.webp",
+    "imageAlt": "Support de révision intensive en mathématiques utilisé pour préparer rapidement le baccalauréat",
+    "cta": null,
+    "items": [
+      {
+        "title": "Priorité aux exercices vraiment rentables",
+        "description": "Le travail se concentre sur les formats les plus fréquents et les plus utiles pour transformer rapidement l’effort en points.",
+        "icon": "/images/intensive-item-1-v2.webp"
+      },
+      {
+        "title": "Remise à niveau ciblée sur l’essentiel",
+        "description": "Les notions indispensables sont reprises de façon resserrée pour reconstruire vite une base exploitable avant l’examen.",
+        "icon": "/images/intensive-item-2-v2.webp"
+      },
+      {
+        "title": "Des repères simples pour ne plus se bloquer",
+        "description": "Des stratégies concrètes permettent d’avancer même quand un exercice paraît fermé au premier regard.",
+        "icon": "/images/intensive-item-3-v2.webp"
+      },
+      {
+        "title": "Un rythme resserré jusqu’à l’épreuve",
+        "description": "Le travail est organisé séance après séance avec une priorité simple : arriver prêt, avec des automatismes vraiment utiles le jour J.",
+        "icon": "/images/intensive-item-4-v2.webp"
+      }
+    ]
+  },
+  "group": {
+    "label": "3 OFFRES COMPLÉMENTAIRES",
+    "title": "Un cadre collectif conçu pour garder rythme et méthode",
+    "description": "Le format en petit groupe permet de bénéficier d’une dynamique collective tout en conservant un suivi réel. Les séances peuvent être organisées en présentiel ou en distanciel, avec un cadre structuré, un rythme régulier et des repères communs pour progresser efficacement dans la durée.",
+    "conclusion": "Vous ne venez pas simplement travailler à plusieurs en mathématiques.",
+    "conclusionHighlight": "Vous avancez dans un cadre collectif structuré, conçu pour maintenir la régularité, la compréhension et l’engagement dans la durée.",
+    "image": "/images/course-framework-group-v3.webp",
+    "imageAlt": "Groupe d'élèves travaillant ensemble autour de supports structurés en mathématiques",
+    "cta": null,
+    "items": [
+      {
+        "title": "Un effectif réduit pour garder un vrai suivi",
+        "description": "Le groupe reste volontairement limité pour permettre un suivi réel, des échanges utiles et un travail efficace sur les exercices de mathématiques.",
+        "icon": "/images/group-item-1-v2.webp"
+      },
+      {
+        "title": "Des explications plus vivantes et concrètes",
+        "description": "Les élèves comparent leurs méthodes et confrontent leurs raisonnements, ce qui facilite la compréhension des exercices de mathématiques.",
+        "icon": "/images/group-item-2-v2.webp"
+      },
+      {
+        "title": "Une dynamique qui entretient la régularité",
+        "description": "Le travail en petit groupe, en présentiel ou en ligne, permet de maintenir un rythme régulier et d’éviter les périodes de décrochage.",
+        "icon": "/images/group-item-3-v2.webp"
+      },
+      {
+        "title": "Des supports communs pour prolonger l’effort",
+        "description": "Fiches, exercices et corrections permettent de prolonger le travail entre les séances et de garder une continuité dans la progression.",
+        "icon": "/images/group-item-4-v2.webp"
+      }
+    ]
+  }
+}
